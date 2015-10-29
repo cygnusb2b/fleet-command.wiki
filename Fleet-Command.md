@@ -2,7 +2,7 @@ Fleet Command is a web application for a fictional game. This project is to be u
 
 ## Requirements
 
-- PHP > 5.4
+- PHP >= 5.4.11
 
 ## Installation
 
