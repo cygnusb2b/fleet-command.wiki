@@ -59,4 +59,3 @@ To commit a change, use the command-line `git` application.
 - To see what is changed, execute `git diff[ filename]`.
 - To add a file to be committed, execute `git add <filename>`.
 - To commit your changes, execute `git commit -m '<message>'`.
-- To push your changes to your repository, execute `git push`.
