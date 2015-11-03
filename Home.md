@@ -2,7 +2,7 @@ To participate in this exercise, you should have received SSH credentials. If yo
 
 In this exercise, you will be connecting to a server hosting a development environment for you. This guide will walk through how to connect to this server to make changes, view the changes in your browser, and provide instructions for configuring your FTP client if needed.
 
-If you would prefer to set up and use your own development environment, you can see the project requirements and basic installation steps [here](local-environment)
+If you would prefer to set up and use your own development environment, you can see the [project requirements](https://github.com/cygnusb2b/fleet-command/wiki/Requirements) and [installation steps](https://github.com/cygnusb2b/fleet-command/wiki/Installation).
 
 ## Your environment
 
