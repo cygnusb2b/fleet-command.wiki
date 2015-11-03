@@ -6,7 +6,7 @@ If you would prefer to set up and use your own development environment, you can 
 
 ## Your environment
 
-Hostname: `<username>.sandbox.baseplatform.io`
+Hostname: `<username>.test-sandbox.baseplatform.io`
 
 ## Connecting
 
