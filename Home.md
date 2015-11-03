@@ -1,6 +1,4 @@
-If you haven't yet, please contact developer@southcomm.com to let us know you want to participate in this exercise. Please make sure you supply your Github username, this will be used to provision your environment. 
-
-**Note**: You **must** [fork this repository](https://github.com/cygnusb2b/fleet-command/fork) in order to make changes!
+**Note**: You **must** [fork this repository](https://github.com/cygnusb2b/fleet-command/fork) in order to make changes! Once you fork this repo, a development environment will automatically be provisioned for you. The provisioning process takes 5-10 minutes; if you are unable to login after this time window, please contact developer@southcomm.com for assistance.
 
 In this exercise, you will be connecting to a server hosting a development environment for you. This guide will walk through how to connect to this server to make changes, view the changes in your browser, and provide instructions for configuring your FTP client if needed.
 
