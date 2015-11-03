@@ -1,4 +1,4 @@
-To participate in this exercise, you should have received SSH credentials. If you haven't, please contact developer@southcomm.com for assistance with initial configuration.
+To participate in this exercise, you should have received SSH credentials. If you haven't, please contact developer@southcomm.com for assistance with initial configuration. Please ensure you provide your Github username to ensure access control is set up properly.
 
 In this exercise, you will be connecting to a server hosting a development environment for you. This guide will walk through how to connect to this server to make changes, view the changes in your browser, and provide instructions for configuring your FTP client if needed.
 
