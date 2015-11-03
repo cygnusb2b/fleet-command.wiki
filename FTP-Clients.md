@@ -6,3 +6,7 @@ This page includes setup instructions for configuring a FTP client to connect us
 
 ## Cyberduck Configuration
 The recommended FTP client for Windows and Mac OSX is [Cyberduck](https://cyberduck.io/). (Note for OSX Users -- The `.zip` file is free, the App store installer is paid.) After installation, follow the steps below to configure your FTP client.
+- After opening Cyberduck, select `Open Connection`.
+- Specify SFTP as the connection type
+- Specify Hostname, username, and password, then click Connect.
+- Click allow for the server key verification.
