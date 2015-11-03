@@ -31,6 +31,8 @@ git config --global user.email "<your@email.address>"
 git config --global user.name "<Your Name>"
 ```
 
+Please delete your fork now. To ensure a consistent testing experience for all users, no changes should be pushed to your fork -- your changes will be reviewed within the development environment. You can delete your fork by visiting your fork's settings `https://github.com/<GHUser>/fleet-command/settings` and selecting the delete option.
+
 ### 3. Generate an SSH key
 In the SSH prompt, execute `ssh-keygen -t rsa -b 4096` to generate a new SSH key. Press the Enter key to use the default settings in each of the following prompts.
 
