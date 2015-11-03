@@ -18,6 +18,7 @@ Password: <GHUser>
 
 You will need to connect to your environment using SSH. If you are Windows and do not have an SSH client, download [Putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html).
 
+### 1. Connect via SSH
 Open your Terminal and execute the following command to connect to your instance. When prompted, your password is the same as your username.
 ```
 ssh <GHUser>@test-sandbox.baseplatform.io
@@ -25,8 +26,13 @@ ssh <GHUser>@test-sandbox.baseplatform.io
 
 You now have a connection open to your environment -- you will use this later when committing your changes. For now, you will need to generate an SSH key and add it to your Github account to allow your changes to be saved to your fork.
 
-In the SSH prompt, execute `ssh-keygen -t rsa -b 4096` to generate a new SSH key. Press the Enter key to use the default settings in each of the following prompts. After you have generated your key, type `cat .ssh/id_rsa.pub` to display your public key. Copy the following line of text (Starts with `ssh-rsa` and ends with `<GHUser>@test-sandbox.baseplatform.io`).
+### 2. Generate an SSH key
+In the SSH prompt, execute `ssh-keygen -t rsa -b 4096` to generate a new SSH key. Press the Enter key to use the default settings in each of the following prompts.
 
+### 3. Copy your SSH public key
+After you have generated your key, type `cat ~/.ssh/id_rsa.pub` to display your public key. Copy the following line of text (Starts with `ssh-rsa` and ends with `<GHUser>@test-sandbox.baseplatform.io`).
+
+### 4. Add your new key to Github
 Next, go to [SSH Keys](https://github.com/settings/ssh) under your Github account settings. Click on Add SSH Key and paste your new public key into the `Key` field. Then select Add Key at the bottom.
 
 ## Making changes
