@@ -14,7 +14,7 @@ You can connect to your environment using SSH with the username and password pro
 
 ## Making changes
 
-Once connected, you can use `vim` or `nano` to edit files. If you would prefer to use an FTP client to upload changes, you can find configuration instructions [here](ftp-clients). Your FTP client must be capable of SFTP (FTP over SSH), or use one of the recommended clients for your platform.
+Once connected, you can use `vim` or `nano` to edit files. If you would prefer to use an FTP client to upload changes, here are [configuration instructions](https://github.com/cygnusb2b/fleet-command/wiki/FTP-Clients). Your FTP client must be capable of SFTP (FTP over SSH), or use one of the recommended clients for your platform.
 
 ## Previewing changes
 
