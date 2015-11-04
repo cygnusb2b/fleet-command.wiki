@@ -22,7 +22,7 @@ Open your Terminal and execute the following command to connect to your instance
 ssh <GHUser>@test-sandbox.baseplatform.io
 ```
 
-You now have a connection open to your environment -- you will use this later when committing your changes. For now, you will need to generate an SSH key and add it to your Github account to allow your changes to be saved to your fork.
+You now have a connection open to your environment -- you will use this later when committing your changes.
 
 ## Making changes
 
