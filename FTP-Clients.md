@@ -9,6 +9,6 @@ The recommended FTP client for Windows and Mac OSX is [Cyberduck](https://cyberd
 - After opening Cyberduck, select `Open Connection`.
 - Specify SFTP as the connection type
 - Specify Hostname, username, and password, then click Connect.
-![Cyberduck Connection Settings](https://s3.amazonaws.com/cygnusimages/fleet-commander/connection_settings.png)
+![Cyberduck Connection Settings](https://s3.amazonaws.com/cygnusimages/fleet-commander/connection_settings.png1)
 - Click allow for the server key verification.
 ![Cyberduck Fingerprint](https://s3.amazonaws.com/cygnusimages/fleet-commander/fingerprint.png)
