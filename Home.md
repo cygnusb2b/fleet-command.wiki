@@ -1,4 +1,4 @@
-To provision a development environment for this exercise, fill out [this form](http://test-sandbox.baseplatform.io/) with your Github username, email address, and full name. Once you submit the form an instance of the environment will be created for you to use.
+You must have a provisioned development environment for this exercise. A URL with the setup form should have been emailed to you. If you haven't received this, please contact developer@southcomm.com.
 
 In this exercise, you will be connecting to a server hosting a development environment for you. This guide will walk through how to connect to this server to make changes, view the changes in your browser, and provide instructions for configuring your FTP client if needed.
 
