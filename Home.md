@@ -43,3 +43,11 @@ To commit a change, use the command-line `git` application.
 - To see what is changed, execute `git diff[ filename]`.
 - To add a file to be committed, execute `git add <filename>`.
 - To commit your changes, execute `git commit -m '<message>'`.
+
+## Asset management
+
+To keep assetic updated with your most recent changes
+* In `fleet-command` execute the following `app/console assetic:watch`
+
+To keep ember updated with your most recent changes
+* In `fleet-command/src/AppBundle/Resources/todo` execute the following `ember build --watch`
