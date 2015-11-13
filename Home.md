@@ -47,7 +47,7 @@ To commit a change, use the command-line `git` application.
 ## Asset management
 
 To keep assetic updated with your most recent changes
-* In `fleet-command` execute the following `app/console assetic:watch`
+* In `~/htdocs` execute the following `app/console assetic:watch`
 
 To keep ember updated with your most recent changes
-* In `fleet-command/src/AppBundle/Resources/todo` execute the following `ember build --watch`
+* In `~/htdocs/src/AppBundle/Resources/todo` execute the following `ember build --watch`
